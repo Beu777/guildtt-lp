@@ -1,52 +1,625 @@
 
 <!DOCTYPE html>
-<html lang="pt-br" class="scroll-smooth">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>GuildTT - Desperte seu Atleta Interior</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #000;
-            color: #fff;
-        }
-        .text-neon {
-            color: #bef264;
-            text-shadow: 0 0 10px rgba(190, 242, 100, 0.5);
-        }
-        .bg-neon {
-            background-color: #bef264;
-        }
-        .border-neon {
-            border-color: #bef264;
-        }
-        .diamond-card {
-            transform: rotate(45deg);
-        }
-        .diamond-content {
-            transform: rotate(-45deg);
-        }
-        .glow-overlay {
-            background: radial-gradient(circle at center, rgba(190, 242, 100, 0.15) 0%, transparent 70%);
-        }
-    </style>
-<script type="importmap">
-{
-  "imports": {
-    "react": "https://esm.sh/react@^19.2.4",
-    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
-    "react/": "https://esm.sh/react@^19.2.4/"
-  }
-}
-</script>
-<link rel="stylesheet" href="/index.css">
-</head>
-<body>
-    <div id="root"></div>
-<script type="module" src="/index.tsx"></script>
-</body>
+
+    <!-- Fonts & Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Main styles -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="container navbar-inner">
+        <div class="navbar-logo">
+          <svg
+            width="100"
+            height="40"
+            viewBox="0 0 120 50"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            class="navbar-logo-svg"
+          >
+            <rect x="59" y="0" width="2" height="12" fill="white" />
+            <rect x="0" y="10" width="38" height="8" fill="white" />
+            <rect x="15" y="18" width="8" height="28" fill="white" />
+            <rect x="82" y="10" width="38" height="8" fill="white" />
+            <rect x="97" y="18" width="8" height="28" fill="white" />
+            <text
+              x="60"
+              y="42"
+              fill="white"
+              font-size="16"
+              font-weight="900"
+              text-anchor="middle"
+              font-family="Arial Black, sans-serif"
+            >
+              GUILD
+            </text>
+          </svg>
+        </div>
+
+        <nav class="navbar-links">
+          <a href="#home">Home</a>
+          <a href="#estrutura">Estrutura</a>
+          <a href="#beneficios">Benefícios</a>
+          <a href="#equipe">Equipe</a>
+          <a href="#galeria">Galeria</a>
+          <a href="#localizacao">Localização</a>
+          <a href="#contato">Contato</a>
+        </nav>
+
+        <button class="navbar-toggle" id="navbarToggle" aria-label="Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+      <nav class="navbar-mobile" id="navbarMobile">
+        <a href="#home">Home</a>
+        <a href="#estrutura">Estrutura</a>
+        <a href="#beneficios">Benefícios</a>
+        <a href="#equipe">Equipe</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#localizacao">Localização</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section id="home" class="section hero">
+        <div class="hero-bg">
+          <img
+            src="./assets/images/hero/background_image.png"
+            alt="Treinamento de tênis de mesa"
+            class="hero-bg-image"
+          />
+          <div class="hero-bg-gradient"></div>
+        </div>
+        <div class="container hero-content">
+          <div class="hero-text">
+            <h1>
+              DESPERTE SEU <br />
+              <span>Atleta</span> INTERIOR
+            </h1>
+            <p>
+              Bem-vindo à <strong>GuildTT</strong>! O lugar onde paixão e
+              técnica se encontram no tênis de mesa! Oferecemos treinamento para
+              todas as idades e níveis, com instrutores experientes, estrutura
+              profissional e um ambiente motivador para você evoluir no esporte.
+            </p>
+            <a href="#contato" class="btn-outline">Entrar em contato</a>
+          </div>
+        </div>
+        <div class="hero-accent"></div>
+      </section>
+
+      <!-- ESTRUTURA -->
+      <section id="estrutura" class="section">
+        <div class="container section-inner structure">
+          <header class="section-header">
+            <div class="section-title-line">
+              <i class="fa-solid fa-building icon"></i>
+              <div class="section-line"></div>
+            </div>
+            <h2>
+              NOSSA <span>ESTRUTURA</span>
+            </h2>
+          </header>
+
+          <div class="structure-grid">
+            <div class="structure-text">
+              <h3>Centro de Treinamento</h3>
+              <p>
+                Na <strong>GuildTT</strong>, oferecemos um ambiente projetado
+                para maximizar sua performance no tênis de mesa. Contamos com um
+                piso especial para treinamento, 5 mesas de alta qualidade e uma
+                localização privilegiada para sua comodidade. Aqui, você
+                encontra o espaço ideal para evoluir no esporte com conforto e
+                segurança. Confira ao lado um pouco de nossa estrutura!
+              </p>
+              <a href="#contato" class="btn-outline-light">Entrar em contato</a>
+            </div>
+
+            <div class="structure-slider">
+              <div class="structure-slider-frame">
+                <img
+                  id="structureImage"
+                  src="./assets/images/structure/slider1.jpg"
+                  alt="Estrutura GuildTT"
+                />
+                <button
+                  class="slider-arrow slider-arrow-left"
+                  id="structurePrev"
+                  aria-label="Imagem anterior"
+                >
+                  <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <button
+                  class="slider-arrow slider-arrow-right"
+                  id="structureNext"
+                  aria-label="Próxima imagem"
+                >
+                  <i class="fa-solid fa-chevron-right"></i>
+                </button>
+                <div class="slider-dots" id="structureDots"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EQUIPE -->
+      <section id="equipe" class="section">
+        <div class="container section-inner">
+          <header class="section-header">
+            <div class="section-title-line">
+              <i class="fa-solid fa-users icon"></i>
+              <div class="section-line"></div>
+            </div>
+            <h2>
+              EQUIPE <span>TÉCNICA</span>
+            </h2>
+          </header>
+
+          <div class="team-grid">
+            <div class="team-grid-inner">
+            <article class="team-card">
+              <div class="team-image-wrap">
+                <img
+                  src="./assets/images/team/treinador1.png"
+                  alt="Rodrigo Mariya"
+                />
+              </div>
+              <div class="team-info">
+                <h3>RODRIGO MARIYA</h3>
+                <p class="team-role">HEAD COACH</p>
+                <p class="team-desc">
+                  Especialista em técnica fundamental e tática avançada, com
+                  mais de 10 anos de experiência.
+                </p>
+              </div>
+            </article>
+
+            <article class="team-card">
+              <div class="team-image-wrap">
+                <img
+                  src="./assets/images/team/treinador2.png"
+                  alt="Laura Gozoli"
+                />
+              </div>
+              <div class="team-info">
+                <h3>LAURA GOZOLI</h3>
+                <p class="team-role">PROFESSIONAL COACH</p>
+                <p class="team-desc">
+                  Focada em alto rendimento e preparação física específica para
+                  atletas de tênis de mesa.
+                </p>
+              </div>
+            </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BENEFÍCIOS -->
+      <section id="beneficios" class="section">
+        <div class="container section-inner">
+          <header class="section-header center">
+            <div class="section-title-line center-line">
+              <i class="fa-solid fa-medal icon"></i>
+              <div class="section-line"></div>
+            </div>
+            <h2>
+              NOSSOS <span>BENEFÍCIOS</span>
+            </h2>
+          </header>
+
+          <div class="benefits-grid">
+            <div class="benefits-grid-inner">
+            <article class="benefit-card">
+              <i class="fa-solid fa-bolt"></i>
+              <h3>Performance</h3>
+              <p>
+                Treinamento focado em técnica e agilidade para competidores de
+                todos os níveis.
+              </p>
+            </article>
+            <article class="benefit-card">
+              <i class="fa-solid fa-heart-pulse"></i>
+              <h3>Saúde e Foco</h3>
+              <p>
+                Melhore coordenação, reflexos e concentração através do esporte.
+              </p>
+            </article>
+            <article class="benefit-card">
+              <i class="fa-solid fa-people-group"></i>
+              <h3>Comunidade</h3>
+              <p>
+                Ambiente motivador para compartilhar experiências com outros
+                apaixonados.
+              </p>
+            </article>
+            <article class="benefit-card">
+              <i class="fa-solid fa-building"></i>
+              <h3>Estrutura</h3>
+              <p>
+                Mesas profissionais e piso especial para o melhor desempenho nos
+                treinos.
+              </p>
+            </article>
+            <article class="benefit-card">
+              <i class="fa-solid fa-person-running"></i>
+              <h3>Coordenação</h3>
+              <p>
+                Refinamento dos reflexos e sincronia entre olhos e mãos em alta
+                velocidade.
+              </p>
+            </article>
+            <article class="benefit-card">
+              <i class="fa-solid fa-brain"></i>
+              <h3>Estratégia</h3>
+              <p>
+                Desenvolvimento de raciocínio rápido e leitura de jogo em cada
+                ponto.
+              </p>
+            </article>
+            <article class="benefit-card">
+              <i class="fa-solid fa-hourglass-half"></i>
+              <h3>Longevidade</h3>
+              <p>
+                Um esporte que mantém corpo e mente ativos por toda a vida.
+              </p>
+            </article>
+            <article class="benefit-card">
+              <i class="fa-solid fa-shield-halved"></i>
+              <h3>Disciplina</h3>
+              <p>
+                Fortaleça sua mentalidade por meio da consistência e superação
+                de limites.
+              </p>
+            </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEEDBACKS -->
+      <section id="feedbacks" class="section">
+        <div class="container section-inner">
+          <header class="section-header">
+            <div class="section-title-line">
+              <i class="fa-solid fa-star icon"></i>
+              <div class="section-line"></div>
+            </div>
+            <h2>
+              FEED<span>BACKS</span>
+            </h2>
+          </header>
+
+          <div class="feedbacks-grid">
+            <div class="feedbacks-grid-inner">
+            <article class="feedback-card">
+              <div class="feedback-header">
+                <div class="feedback-avatar">F</div>
+                <div>
+                  <h3>Fulano de Tal</h3>
+                  <div class="feedback-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+              </div>
+              <p class="feedback-text">
+                "Ambiente fantástico para treinar. As mesas são de primeira
+                linha e os instrutores realmente sabem o que fazem."
+              </p>
+              <span class="feedback-date">01/11/2024</span>
+            </article>
+
+            <article class="feedback-card">
+              <div class="feedback-header">
+                <div class="feedback-avatar">C</div>
+                <div>
+                  <h3>Ciclano Silva</h3>
+                  <div class="feedback-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star faded"></i>
+                  </div>
+                </div>
+              </div>
+              <p class="feedback-text">
+                "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua."
+              </p>
+              <span class="feedback-date">25/10/2024</span>
+            </article>
+
+            <article class="feedback-card">
+              <div class="feedback-header">
+                <div class="feedback-avatar">B</div>
+                <div>
+                  <h3>Beltrano Souza</h3>
+                  <div class="feedback-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+              </div>
+              <p class="feedback-text">
+                "Melhor lugar da região para quem quer levar o tênis de mesa a
+                sério. Recomendo fortemente!"
+              </p>
+              <span class="feedback-date">15/10/2024</span>
+            </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- INSTAGRAM GRID -->
+      <section id="galeria" class="section">
+        <div class="container section-inner">
+          <header class="section-header">
+            <div class="section-title-line">
+              <i class="fa-brands fa-instagram icon"></i>
+              <div class="section-line"></div>
+            </div>
+            <h2>
+              NOSSO <span>#INSTAGRAM</span>
+            </h2>
+          </header>
+
+          <div class="instagram-grid">
+            <div class="instagram-grid-inner">
+            <div class="instagram-item">
+              <img
+                src="https://images.unsplash.com/photo-1543326727-cf6c39e8f84c?auto=format&fit=crop&q=80&w=400"
+                alt="Instagram 1"
+              />
+            </div>
+            <div class="instagram-item">
+              <img
+                src="https://images.unsplash.com/photo-1534158914592-062992fbe900?auto=format&fit=crop&q=80&w=400"
+                alt="Instagram 2"
+              />
+            </div>
+            <div class="instagram-item">
+              <img
+                src="https://images.unsplash.com/photo-1611082103901-1e944111352d?auto=format&fit=crop&q=80&w=400"
+                alt="Instagram 3"
+              />
+            </div>
+            <div class="instagram-item">
+              <img
+                src="https://images.unsplash.com/photo-1544256718-3bcf237f3974?auto=format&fit=crop&q=80&w=400"
+                alt="Instagram 4"
+              />
+            </div>
+            <div class="instagram-item">
+              <img
+                src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&q=80&w=400"
+                alt="Instagram 5"
+              />
+            </div>
+            <div class="instagram-item">
+              <img
+                src="https://images.unsplash.com/photo-1511067007398-7e4b90cfa4bc?auto=format&fit=crop&q=80&w=400"
+                alt="Instagram 6"
+              />
+            </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LOCALIZAÇÃO -->
+      <section id="localizacao" class="section">
+        <div class="container section-inner location">
+          <header class="section-header">
+            <div class="section-title-line">
+              <i class="fa-solid fa-location-dot icon"></i>
+              <div class="section-line"></div>
+            </div>
+            <h2>
+              NOSSA <span>LOCALIZAÇÃO</span>
+            </h2>
+          </header>
+
+          <div class="location-grid">
+            <div class="location-grid-inner">
+            <div class="location-text">
+              <div class="location-box">
+                <h3>Onde estamos</h3>
+                <p>
+                  Rua Terêncio Costa Dias, 64<br />
+                  Parque Santa Isabel<br />
+                  Sorocaba - SP, 18052-200
+                </p>
+              </div>
+              <ul class="location-info">
+                <li>
+                  <i class="fa-solid fa-clock"></i> Segunda a Sexta: 08:00 -
+                  22:00
+                </li>
+                <li>
+                  <i class="fa-solid fa-calendar-days"></i> Sábados: 09:00 -
+                  18:00
+                </li>
+                <li>
+                  <i class="fa-solid fa-phone"></i> (15) 99194-5353
+                </li>
+              </ul>
+              <a
+                href="https://www.google.com/maps/dir/?api=1&destination=Rua+Ter%C3%AAncio+Costa+Dias,+64,+Sorocaba+SP"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-primary"
+              >
+                Como chegar
+              </a>
+            </div>
+
+            <div class="location-map">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3658.6253504856015!2d-47.4907726!3d-23.5101257!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c5f532a8740001%3A0xc49666c88820f171!2sR.%20Ter%C3%AAncio%20Costa%20Dias%2C%2064%20-%20Parque%20Santa%20Isabel%2C%20Sorocaba%20-%20SP%2C%2018052-200!5e0!3m2!1spt-BR!2sbr!4v1710000000000!5m2!1spt-BR!2sbr"
+                width="100%"
+                height="100%"
+                style="border: 0; filter: grayscale(1) invert(1) contrast(1.2);"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTATO -->
+      <section id="contato" class="section">
+        <div class="container section-inner contact">
+          <header class="section-header contact-header">
+            <div class="section-title-line">
+              <div class="contact-line"></div>
+            </div>
+            <h2>
+              ENTRE EM <span>CONTATO</span>
+              <i class="fa-solid fa-phone"></i>
+            </h2>
+          </header>
+
+          <div class="contact-grid">
+            <div class="contact-grid-inner">
+            <div class="contact-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1544256718-3bcf237f3974?auto=format&fit=crop&q=80&w=800"
+                alt="Jogador de tênis de mesa"
+              />
+              <div class="contact-location-tag">
+                <p class="label">Localização</p>
+                <p>Rua Terêncio Costa Dias, 64<br />Sorocaba - SP</p>
+              </div>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+              <h3>Agende uma aula experimental</h3>
+              <p>
+                Preencha os campos abaixo e entraremos em contato o mais rápido
+                possível.
+              </p>
+
+              <label>
+                <span>Nome</span>
+                <input
+                  type="text"
+                  name="name"
+                  required
+                  placeholder="Seu nome completo"
+                />
+              </label>
+
+              <label>
+                <span>Telefone</span>
+                <input
+                  type="tel"
+                  name="phone"
+                  required
+                  placeholder="(15) 99999-9999"
+                />
+              </label>
+
+              <label>
+                <span>Sua mensagem</span>
+                <textarea
+                  name="message"
+                  rows="3"
+                  placeholder="Como podemos te ajudar?"
+                ></textarea>
+              </label>
+
+              <button type="submit" class="btn-primary block">
+                Enviar mensagem
+              </button>
+            </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <svg
+            width="100"
+            height="40"
+            viewBox="0 0 120 50"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            class="footer-logo-svg"
+          >
+            <rect x="59" y="0" width="2" height="12" fill="white" />
+            <rect x="0" y="10" width="38" height="8" fill="white" />
+            <rect x="15" y="18" width="8" height="28" fill="white" />
+            <rect x="82" y="10" width="38" height="8" fill="white" />
+            <rect x="97" y="18" width="8" height="28" fill="white" />
+            <text
+              x="60"
+              y="42"
+              fill="white"
+              font-size="16"
+              font-weight="900"
+              text-anchor="middle"
+              font-family="Arial Black, sans-serif"
+            >
+              GUILD
+            </text>
+          </svg>
+          <p class="footer-tagline">Training Center</p>
+        </div>
+
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <i class="fa-brands fa-facebook"></i>
+          </a>
+          <a href="#" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+        </div>
+
+        <div class="footer-copy">
+          <p>© 2024 GuildTT. Todos os direitos reservados.</p>
+          <p class="footer-sub">Design for Performance</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="./script.js"></script>
+  </body>
 </html>
